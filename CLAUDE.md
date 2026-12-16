@@ -2,8 +2,8 @@
 
 The weekly virtual learning series, the
 Apply arm of CHART. One repo: the month-by-month dashboard at the root
-plus 27 course sites under `courses/<slug>/`, published as one GitHub
-Pages site at https://me5231979.github.io/Anchors-Edge/.
+plus 27 course sites under `courses/<slug>/`, published as one site on
+Vercel (team futures-learning-hub), deployed from `main`.
 
 Slugs are `<mon>-<day>`: `oct-monday` ... `jun-thursday`. Manager Monday
 is for managers; Take-Off Tuesday and Thrive Thursday are for all staff;
@@ -64,7 +64,16 @@ and sums exactly to 45 and 30.
 
 ## Publishing
 
+Vercel is the official host. It deploys `main` to production on every
+push; every other branch gets a Vercel preview URL (see the commit's
+Vercel status on GitHub). Never push straight to `main`: push a branch,
+check its preview, then merge.
+
 ```
-git push -u origin <branch>
-git branch -f gh-pages main && git push -f origin gh-pages   # when publishing from main
+git fetch origin && git switch -c <branch> origin/main   # always start from main
+git push -u origin <branch>                              # -> Vercel preview
+git switch main && git merge --ff-only <branch> && git push origin main   # -> live
 ```
+
+`gh-pages` (https://futureslearninghub.github.io/Anchors-Edge/) is retired:
+do not update it, and never force-push it from `main`.
