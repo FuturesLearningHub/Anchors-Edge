@@ -124,7 +124,7 @@ def session_row(m, day, label, aud):
             <a class="btn btn--dark" href="courses/{slug}/">Launch</a>
             <a class="btn session__signup" href="#" data-signup title="Sign-up link coming soon">Sign up</a>
             <a class="btn btn--ghost-dark session__fac" href="courses/{slug}/facilitator/">Facilitator</a>
-            <a class="btn btn--ghost-dark" href="courses/{slug}/web/">Self-paced</a>
+            <a class="btn btn--ghost-dark" href="courses/{slug}/web/">View recordings</a>
           </span>
         </div>'''
 
