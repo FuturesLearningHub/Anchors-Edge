@@ -15,7 +15,7 @@ a course.
 import json, os, sys, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://futureslearninghub.github.io/Anchors-Edge/"
+from siteurl import SITE
 SIGNUP = "[sign-up link]"   # replaced once the registration URL exists
 
 # The wellness thread for each month: the idea, why it belongs beside this

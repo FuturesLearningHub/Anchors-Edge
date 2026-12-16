@@ -3,7 +3,10 @@
 The weekly virtual learning series, the
 Apply arm of CHART. One repo: the month-by-month dashboard at the root
 plus 27 course sites under `courses/<slug>/`, published as one site on
-Vercel (team futures-learning-hub), deployed from `main`.
+Vercel (team futures-learning-hub, project anchors-edge-jk3a), deployed
+from `main` to https://anchors-edge-jk3a.vercel.app/. That address lives
+in one place, `tools/siteurl.py`; every QR code, slide link, guide and
+message reads it. Change it there and regenerate everything.
 
 Slugs are `<mon>-<day>`: `oct-monday` ... `jun-thursday`. Manager Monday
 is for managers; Take-Off Tuesday and Thrive Thursday are for all staff;
