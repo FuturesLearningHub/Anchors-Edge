@@ -148,6 +148,64 @@ def workshop_row(m):
         </div>"""
 
 
+# January 2027: live Teams sessions from the January email. They are not
+# courses (no course site, facilitator or self-paced edition), so the card
+# lists each session with its date and a Register link.
+JANUARY = {
+    "date": "January 2027",
+    "theme": "Your January Sessions",
+    "tagline": "Five live sessions, one hour each, on wellbeing, staff advocacy, career growth, manager skills, and your Vanderbilt benefits. Every session runs noon to 1 p.m. Central on Microsoft Teams.",
+    "sessions": [
+        {"series": "Wellness Wednesday", "when": "Wed, Jan 6 · noon to 1 p.m. CT",
+         "title": "January\u2019s Personify Health Webinar",
+         "desc": "Each month explores a different part of wellbeing, with practical strategies and the Personify Health resources to put them into practice. New and long-time users alike will pick up platform tips, news on upcoming challenges, and ways to get the most from their rewards.",
+         "url": "https://events.teams.microsoft.com/event/dc059ddc-6b03-4a63-926e-601671589e66@ba5a7f39-e3be-4ab3-b450-67fa80faecad?source=copyLinkOneEventsShareDialog"},
+        {"series": "Thrive Thursday", "when": "Thu, Jan 14 · noon to 1 p.m. CT",
+         "title": "University Staff Advisory Council (USAC) and You!",
+         "desc": "Learn what USAC does and how to work with your USAC representatives for professional development and staff advocacy within your division.",
+         "url": "https://events.teams.microsoft.com/event/b37b6710-785e-44b4-876b-547a7699f59f@ba5a7f39-e3be-4ab3-b450-67fa80faecad?source=copyLinkOneEventsShareDialog"},
+        {"series": "Take-Off Tuesday", "when": "Tue, Jan 19 · noon to 1 p.m. CT",
+         "title": "Your 2027 Career Flight Plan",
+         "desc": "Look back at the skills you built in 2026, see what staff across Vanderbilt learned most, and leave with a one-page plan to grow one skill in 2027. No preparation needed; just bring something to write on.",
+         "url": "https://events.teams.microsoft.com/event/4d3e62c4-8ddf-45fb-b6a4-1934d9771602@ba5a7f39-e3be-4ab3-b450-67fa80faecad?source=copyLinkOneEventsShareDialog"},
+        {"series": "Manager Monday", "when": "Mon, Jan 25 · noon to 1 p.m. CT",
+         "title": "The Strategic Partnership Nobody Trained You For",
+         "desc": "Most leaders are handed an admin but never shown how to work with one. This hour shows managers how to move that partnership from transactional to strategic, and what they gain from it.",
+         "url": "https://events.teams.microsoft.com/event/47fe5002-7150-4b79-a371-efa6079df6db@ba5a7f39-e3be-4ab3-b450-67fa80faecad?source=copyLinkOneEventsShareDialog"},
+        {"series": "Thrive Thursday · Benefits Spotlight", "when": "Thu, Jan 28 · noon to 1 p.m. CT",
+         "title": "Hinge Health",
+         "desc": "Our monthly benefits spotlight takes a closer look at a program you already have through your Vanderbilt benefits. This month: Hinge Health.",
+         "url": "https://events.teams.microsoft.com/event/75a6f87d-9ba6-4928-96f5-b9f4c7581123@ba5a7f39-e3be-4ab3-b450-67fa80faecad?source=copyLinkOneEventsShareDialog"},
+    ],
+}
+
+
+def event_row(e):
+    return f'''
+        <div class="session">
+          <span class="session__day">{esc(e["series"])}<small>{esc(e["when"])}</small></span>
+          <div class="session__body"><h4>{esc(e["title"])}</h4><p>{esc(e["desc"])}</p></div>
+          <span class="session__cta">
+            <a class="btn btn--dark" href="{html.escape(e["url"])}" target="_blank" rel="noopener" aria-label="Register for {html.escape(e["title"])} (opens Microsoft Teams in a new tab)">Register</a>
+          </span>
+        </div>'''
+
+
+def january_card(j):
+    rows = "".join(event_row(e) for e in j["sessions"])
+    return f'''
+      <article class="month" data-goal="0" data-avail="2026-12-01" data-reveal id="jan2027">
+        <div class="month__head">
+          <span class="month__date">{esc(j["date"])}</span>
+          <span class="month__goal">Live on Microsoft Teams · 60 min</span>
+        </div>
+        <h3>{esc(j["theme"])}</h3>
+        <p class="month__tagline">{esc(j["tagline"])}</p>
+        <div class="sessions">{rows}
+        </div>
+      </article>'''
+
+
 def month_card(m):
     g = GOALS[m["goal"]]
     rows = "".join(session_row(m, d, lbl, aud) for d, lbl, aud in DAYS)
@@ -312,7 +370,7 @@ page = f'''<!DOCTYPE html>
         <button class="filterchip" data-goal="2" aria-pressed="false">Goal 2 · Manager Effectiveness</button>
         <button class="filterchip" data-goal="3" aria-pressed="false">Goal 3 · AI Readiness</button>
       </div>
-      <div class="months" id="catalog">{''.join(month_card(m) for m in MONTHS)}
+      <div class="months" id="catalog">{january_card(JANUARY)}{''.join(month_card(m) for m in MONTHS)}
       </div>
     </div>
   </section>
