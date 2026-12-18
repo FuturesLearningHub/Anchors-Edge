@@ -1,8 +1,8 @@
 {
  "slug": "mar-tuesday",
  "series": "Take-Off Tuesday",
- "month": "March 2027",
- "monthShort": "Mar",
+ "month": "May 2027",
+ "monthShort": "May",
  "monthIndex": 6,
  "theme": "Coaching as the Core Manager Behavior",
  "goal": 2,
@@ -186,7 +186,7 @@
         "coach": "A real direction now. Add the first step you are taking and it becomes something a manager or mentor can actually respond to."
        },
        {
-        "t": "Present to a leadership audience twice this year; first rep at the May ops review.",
+        "t": "Present to a leadership audience twice this year; first rep at the July ops review.",
         "pts": 3,
         "coach": "Direction plus a dated first step. A reader knows exactly what you want and how to help; that is a goal that attracts opportunity."
        }
@@ -206,7 +206,7 @@
         "coach": "Dated and topical, which future you will appreciate. It still lacks the agreement, which is the part everyone forgets first."
        },
        {
-        "t": "Mar 1:1: agreed I shadow the onboarding project through April; revisit in May 1:1.",
+        "t": "Mar 1:1: agreed I shadow the onboarding project through June; revisit in July 1:1.",
         "pts": 3,
         "coach": "Date, agreement, follow-up. This note runs the next conversation for you and quietly holds everyone to what was said."
        }
@@ -219,8 +219,8 @@
      "weak": "Oracle has words in it. Six months from now they will tell you nothing and show a reader even less."
     },
     "reactions": {
-     "strong": "In April, a project lead searching for presentation-hungry staff finds your goal and offers you the May ops review slot. The note means the shadow agreement holds without anyone being reminded.",
-     "mid": "The May 1:1 opens with 'remind me what we said?' You rebuild half the agreement from memory, and the May rep quietly slips to fall.",
+     "strong": "In June, a project lead searching for presentation-hungry staff finds your goal and offers you the July ops review slot. The note means the shadow agreement holds without anyone being reminded.",
+     "mid": "The July 1:1 opens with 'remind me what we said?' You rebuild half the agreement from memory, and the July rep quietly slips to fall.",
      "weak": "A talent review skims your profile and moves on; there was nothing to act on. The onboarding shadow never happens, and nobody notices it was ever discussed."
     }
    }
@@ -271,7 +271,7 @@
   "headline": "One goal, on the record, <em>this week</em>.",
   "lead": "Draft the entry here, then put the real thing in Oracle before the week ends. Nothing you type on this screen is saved or sent; the Oracle entry is the one that counts.",
   "whoLabel": "Your goal, in one sentence a reader could act on.",
-  "whoPlaceholder": "e.g. lead a cross-department project this year; first step booked by April",
+  "whoPlaceholder": "e.g. lead a cross-department project this year; first step booked by June",
   "practiceLabel": "What will you capture first?",
   "whoRow": "The goal",
   "practices": [
@@ -323,7 +323,7 @@
   "brandline": "Enter the goal in Oracle this week."
  },
  "facilitator": {
-  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; no one is assumed to manage people. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; March is the Coaching as the Core Manager Behavior month, and this session gives every staff member the record side of it.",
+  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; no one is assumed to manage people. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; May is the Coaching as the Core Manager Behavior month, and this session gives every staff member the record side of it.",
   "pulse": "Seven days out, send the pulse: 'Is your development goal in Oracle? Did you note your last career conversation? What did writing it down make clearer?' Count of new Oracle goals is the month's adoption signal for the record.",
   "s1": {
    "title": "Why the record matters",
@@ -374,7 +374,7 @@
   "s3": {
    "title": "Write the entry",
    "purpose": "Turn goals and notes into entries a future reader can act on: direction, date, agreement, follow-up.",
-   "say": "Oracle rewards a particular kind of writing, and it is teachable in one line: write so a reader can act. 'Improve communication' gives a reader nothing. 'Present to a leadership audience twice this year, first rep at the May ops review' gives them everything: what you want, when it starts, how to help. Donald Sull's research at MIT Sloan lands in the same place: specific goals beat 'do your best' by a wide margin, and goals work harder when other people can see them, which is the whole point of writing yours into Oracle. Same with notes. Date, agreement, follow-up, and the note runs your next conversation for you.",
+   "say": "Oracle rewards a particular kind of writing, and it is teachable in one line: write so a reader can act. 'Improve communication' gives a reader nothing. 'Present to a leadership audience twice this year, first rep at the July ops review' gives them everything: what you want, when it starts, how to help. Donald Sull's research at MIT Sloan lands in the same place: specific goals beat 'do your best' by a wide margin, and goals work harder when other people can see them, which is the whole point of writing yours into Oracle. Same with notes. Date, agreement, follow-up, and the note runs your next conversation for you.",
    "facilitate": [
     "Run Build your entry; two minutes for both fields, then save it.",
     "Ask one volunteer to read their six-months-later outcome aloud.",

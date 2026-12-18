@@ -2,7 +2,7 @@
  "meta": {
   "program": "The 90-Day Plan · Take-Off Tuesday · Anchor's Edge · Vanderbilt",
   "totalMinutes": 45,
-  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; no one is assumed to manage anyone. Works for 6 to 40 on a call; breakouts run in pairs. June closes the series year with From Insight to Action; the traffic light from January and April carries straight in.",
+  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; no one is assumed to manage anyone. Works for 6 to 40 on a call; breakouts run in pairs. August closes the series year with From Insight to Action; the traffic light from March and June carries straight in.",
   "roomSetup": "Virtual, instructor led: camera on, deck link in chat, breakouts of 2 available. Learners follow on their own screens via the welcome-slide link or QR. Nothing typed into the deck is saved or sent.",
   "postSession": "Seven days out, send the pulse: 'Are your three lines dated? Did the first skill rep or handoff happen? Who holds your day-30 review?' Count of plans with a booked day-30 review is the Level 3 metric for the month.",
   "paths": {
@@ -68,8 +68,8 @@
     "a": "That is what the day-30 review is for: catch it while the plan is alive. Keep the handoff as a first-draft step with your own review on top; quality usually recovers when the human stays as editor. If it does not, swap the task, and the plan still stands."
    },
    {
-    "q": "Ninety days from June lands in September. Does the plan survive summer schedules?",
-    "a": "That is exactly why the plan is three lines instead of ten, and why the review sits at day 30, before the heaviest vacation stretch. A small plan bends around a summer; an ambitious one breaks against it."
+    "q": "Ninety days from August lands in November. Does the plan survive the start of the fall semester?",
+    "a": "That is exactly why the plan is three lines instead of ten, and why the review sits at day 30, before the semester gets heavy. A small plan bends around a busy fall; an ambitious one breaks against it."
    }
   ],
   "templates": [
@@ -127,7 +127,7 @@
   {
    "title": "One skill to build",
    "purpose": "Shrink skill ambitions into one named, checkable, 90-day goal.",
-   "say": "A year of AI learning could fade into a shelf of good intentions. It is going to land in a plan instead, and the plan has exactly three lines. Line one is a skill, and the discipline is smallness: a skill you can name the work for, check by September, and practice inside your actual job.",
+   "say": "A year of AI learning could fade into a shelf of good intentions. It is going to land in a plan instead, and the plan has exactly three lines. Line one is a skill, and the discipline is smallness: a skill you can name the work for, check by November, and practice inside your actual job.",
    "facilitate": [
     "Read the 90-day skill test card aloud, all three questions.",
     "Read the In the room card; everyone runs their own skill through the three questions silently.",
@@ -139,9 +139,9 @@
      "A named task with a tool attached",
      "Some resistance; the ambitious version feels better"
     ],
-    "respond": "Honor the ambition, then aim it: the big version is the direction, the small version is the plan. September can only check the small one."
+    "respond": "Honor the ambition, then aim it: the big version is the direction, the small version is the plan. November can only check the small one."
    },
-   "debrief": "Named work, checkable by September, practiced inside the job. Any skill that passes those three questions is plan-ready.",
+   "debrief": "Named work, checkable by November, practiced inside the job. Any skill that passes those three questions is plan-ready.",
    "watchFor": "Goals stated as courses to take. Courses feed skills; ask what task the course serves.",
    "transition": "Line two: the task you stop doing by hand.",
    "coreNote": "Core: skip the breakout; collect three shrunken skills in chat.",
@@ -191,7 +191,7 @@
     ],
     "respond": "Right. The habit line is proof you are steering. People who name what stays human hand off the rest with much less anxiety."
    },
-   "debrief": "Three lines, all dated, reviewed at day 30 with a witness. That is a plan a real September can grade.",
+   "debrief": "Three lines, all dated, reviewed at day 30 with a witness. That is a plan a real November can grade.",
    "watchFor": "Plans with five skills and three handoffs. More lines mean fewer finishes; hold them to three.",
    "transition": "Quick recap, then you write the real one.",
    "coreNote": "Core: skip the chat collection; run the builder solo.",

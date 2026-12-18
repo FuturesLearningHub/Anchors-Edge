@@ -1,8 +1,8 @@
 {
  "slug": "dec-thursday",
  "series": "Thrive Thursday",
- "month": "December 2026",
- "monthShort": "Dec",
+ "month": "February 2027",
+ "monthShort": "Feb",
  "monthIndex": 3,
  "theme": "The Vanderbilt Manager Standard",
  "goal": 2,
@@ -393,7 +393,7 @@
    "coreNote": "Core: everyone runs the builder solo; skip the read-aloud."
   },
   "capstoneSay": "Now aim it at something real. One expectation in your week that would fail the done test. Name it, roles only, pick your move and your window, and build the card. Copy it somewhere you will see it tomorrow. Two minutes, quiet, go.",
-  "closeSay": "That closes the manager standard week. Monday named the behaviors, Tuesday put the Oracle tools in your hands, and today you got the clarity moves that make expectations stick from either chair. If you want to keep pulling the thread this month, the LinkedIn Learning course New Manager Foundations with Todd Dewett is open to everyone, and the navigators are running a walk-through clinic on the standard itself. Next week the rhythm continues, and January opens the next theme, AI at Work: Start Where You Are. Go run your clarity card first.",
+  "closeSay": "That closes the manager standard week. Monday named the behaviors, Tuesday put the Oracle tools in your hands, and today you got the clarity moves that make expectations stick from either chair. If you want to keep pulling the thread this month, the LinkedIn Learning course New Manager Foundations with Todd Dewett is open to everyone, and the navigators are running a walk-through clinic on the standard itself. Next week the rhythm continues, and March opens the next theme, AI at Work: Start Where You Are. Go run your clarity card first.",
   "contingencies": [
    {
     "if": "Screen share or the site fails mid-session",

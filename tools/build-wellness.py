@@ -21,7 +21,7 @@ SIGNUP = "[sign-up link]"   # replaced once the registration URL exists
 # The wellness thread for each month: the idea, why it belongs beside this
 # month's theme, and one thing a person can actually do the same day.
 WELLNESS = [
-    {"n": 3, "slug": "dec", "date": "December 2026", "theme": "The Vanderbilt Manager Standard",
+    {"n": 3, "slug": "dec", "date": "February 2027", "theme": "The Vanderbilt Manager Standard",
      "title": "Pace is a leadership behavior",
      "points": [
         "Teams copy the pace they see. A leader who sends messages at midnight teaches the team that midnight is when work happens, whatever the policy says.",
@@ -29,7 +29,7 @@ WELLNESS = [
         "This month is about observable behaviors. Pace is one of the most observable of all.",
      ],
      "do": "Pick one boundary you can make visible this week: a scheduled send, a real lunch, or a meeting that ends on time."},
-    {"n": 4, "slug": "jan", "date": "January 2027", "theme": "AI at Work: Start Where You Are",
+    {"n": 4, "slug": "jan", "date": "March 2027", "theme": "AI at Work: Start Where You Are",
      "title": "Cognitive load, and when to put something down",
      "points": [
         "Every new tool costs attention before it saves any. That cost is real and temporary, and it is worth naming rather than pretending it away.",
@@ -37,7 +37,7 @@ WELLNESS = [
         "Notice what you are actually spending recovered time on. If it is more low-value work, the tool did not help.",
      ],
      "do": "After you save time with any tool this week, name where that time went. If the answer is nothing good, choose differently next time."},
-    {"n": 5, "slug": "feb", "date": "February 2027", "theme": "Retain, Grow, Move",
+    {"n": 5, "slug": "feb", "date": "April 2027", "theme": "Retain, Grow, Move",
      "title": "Growth is a wellbeing question",
      "points": [
         "People rarely describe career stagnation as a wellbeing problem, but it behaves like one: low energy, less initiative, a slow pull away from work that used to matter.",
@@ -45,7 +45,7 @@ WELLNESS = [
         "Asking for growth is not disloyalty. Managers hearing the ask is how people stay.",
      ],
      "do": "Name one thing you want to be better at a year from now, and tell one person who could help."},
-    {"n": 6, "slug": "mar", "date": "March 2027", "theme": "Coaching as the Core Manager Behavior",
+    {"n": 6, "slug": "mar", "date": "May 2027", "theme": "Coaching as the Core Manager Behavior",
      "title": "Listening lowers the load on both sides",
      "points": [
         "Being genuinely listened to reduces the pressure of a problem even when nothing about the problem changes. That is why a good conversation can leave you lighter.",
@@ -53,7 +53,7 @@ WELLNESS = [
         "Most of the skill is restraint: fewer interruptions, one honest question, a pause before answering.",
      ],
      "do": "In one conversation this week, ask a second question before you offer any advice."},
-    {"n": 7, "slug": "apr", "date": "April 2027", "theme": "Spot AI-Exposed Work",
+    {"n": 7, "slug": "apr", "date": "June 2027", "theme": "Spot AI-Exposed Work",
      "title": "Change fatigue is real, and it has a pace",
      "points": [
         "Change fatigue is not resistance. It is what happens when changes arrive faster than people can absorb them, and it shows up as flat energy rather than open objection.",
@@ -61,7 +61,7 @@ WELLNESS = [
         "Naming the fatigue out loud costs nothing and takes a surprising amount of pressure out of a team.",
      ],
      "do": "Ask your team, or yourself, which change is still only half-landed. Finish that one before starting another."},
-    {"n": 8, "slug": "may", "date": "May 2027", "theme": "Measured Leader Behavior",
+    {"n": 8, "slug": "may", "date": "July 2027", "theme": "Measured Leader Behavior",
      "title": "Receiving feedback without emptying the tank",
      "points": [
         "Feedback lands hardest when it feels like a verdict on who you are rather than information about something you did.",
@@ -69,7 +69,7 @@ WELLNESS = [
         "One adjustment is a complete response. Trying to fix everything at once is how people end up avoiding feedback altogether.",
      ],
      "do": "The next time you get feedback, say thank you and write it down. Choose your one adjustment tomorrow, not in the moment."},
-    {"n": 9, "slug": "jun", "date": "June 2027", "theme": "From Insight to Action",
+    {"n": 9, "slug": "jun", "date": "August 2027", "theme": "From Insight to Action",
      "title": "Recovery before the next stretch",
      "points": [
         "Rest is not what happens when the work runs out. Planned recovery is what makes the next stretch of work possible.",

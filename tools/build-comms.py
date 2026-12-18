@@ -22,13 +22,13 @@ dash = import_module("build-dashboard".replace("-", "_")) if False else None
 
 # month data mirrors the dashboard (kept small here to stay standalone)
 MONTHS = [
-    {"n": 3, "slug": "dec", "date": "December 2026", "goal": 2, "theme": "The Vanderbilt Manager Standard"},
-    {"n": 4, "slug": "jan", "date": "January 2027", "goal": 3, "theme": "AI at Work: Start Where You Are"},
-    {"n": 5, "slug": "feb", "date": "February 2027", "goal": 1, "theme": "Retain, Grow, Move"},
-    {"n": 6, "slug": "mar", "date": "March 2027", "goal": 2, "theme": "Coaching as the Core Manager Behavior"},
-    {"n": 7, "slug": "apr", "date": "April 2027", "goal": 3, "theme": "Spot AI-Exposed Work"},
-    {"n": 8, "slug": "may", "date": "May 2027", "goal": 2, "theme": "Measured Leader Behavior"},
-    {"n": 9, "slug": "jun", "date": "June 2027", "goal": 3, "theme": "From Insight to Action"},
+    {"n": 3, "slug": "dec", "date": "February 2027", "goal": 2, "theme": "The Vanderbilt Manager Standard"},
+    {"n": 4, "slug": "jan", "date": "March 2027", "goal": 3, "theme": "AI at Work: Start Where You Are"},
+    {"n": 5, "slug": "feb", "date": "April 2027", "goal": 1, "theme": "Retain, Grow, Move"},
+    {"n": 6, "slug": "mar", "date": "May 2027", "goal": 2, "theme": "Coaching as the Core Manager Behavior"},
+    {"n": 7, "slug": "apr", "date": "June 2027", "goal": 3, "theme": "Spot AI-Exposed Work"},
+    {"n": 8, "slug": "may", "date": "July 2027", "goal": 2, "theme": "Measured Leader Behavior"},
+    {"n": 9, "slug": "jun", "date": "August 2027", "goal": 3, "theme": "From Insight to Action"},
 ]
 GOAL_NAMES = {1: "Talent Marketplace & Transfer Portal",
               2: "Manager Effectiveness at Scale",

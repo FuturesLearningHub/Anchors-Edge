@@ -2,8 +2,8 @@
   "slug": "jun-workshop",
   "format": "workshop",
   "series": "Navigator Workshop",
-  "month": "June 2027",
-  "monthShort": "Jun",
+  "month": "August 2027",
+  "monthShort": "Aug",
   "monthIndex": 9,
   "theme": "From Insight to Action",
   "goal": 3,
@@ -99,7 +99,7 @@
           {
             "key": "Who hears the plan first",
             "opts": [
-              {"t": "Nobody yet; it needs polishing first", "pts": 1, "coach": "Polish is how plans hide. A plan nobody has heard has no witnesses, and unwitnessed dates negotiate themselves away by July."},
+              {"t": "Nobody yet; it needs polishing first", "pts": 1, "coach": "Polish is how plans hide. A plan nobody has heard has no witnesses, and unwitnessed dates negotiate themselves away by September."},
               {"t": "Leadership, so it arrives pre-approved", "pts": 2, "coach": "Sometimes needed, rarely first. A plan that reaches the team as an announcement reads as a verdict, and this year taught the cost of verdicts."},
               {"t": "The person whose work changes, framed as growth", "pts": 3, "coach": "They hear it from you, early, as a growth story: what you saw change, what you want to grow, what stays theirs. That conversation is the plan's real launch."}
             ]
@@ -107,7 +107,7 @@
           {
             "key": "How the dates hold through summer",
             "opts": [
-              {"t": "They're on the plan; that should do it", "pts": 1, "coach": "Paper holds ink, never dates. Summer schedules eat undefended plans, and September will ask what happened."},
+              {"t": "They're on the plan; that should do it", "pts": 1, "coach": "Paper holds ink, never dates. Busy fall schedules eat undefended plans, and November will ask what happened."},
               {"t": "You keep the whole plan on your own to-do list", "pts": 2, "coach": "Now one busy manager is the single point of failure. Owners exist so the plan survives your week; give each step back to its owner."},
               {"t": "Each step sits on its owner's calendar, with a peer check-in booked from this table", "pts": 3, "coach": "Calendars plus a witness from this room. The plan now has more defenders than obstacles, which is the winning ratio for any summer."}
             ]
@@ -120,7 +120,7 @@
         },
         "reactions": {
           "strong": "The first conversation lands as investment, and the person whose work is changing adds a step you hadn't seen. At the peer check-in you report motion, and borrow one idea back.",
-          "mid": "August arrives and the plan is intact and unstarted. The fix is unchanged: one conversation, booked. The table that tested your plan would still take your call.",
+          "mid": "October arrives and the plan is intact and unstarted. The fix is unchanged: one conversation, booked. The table that tested your plan would still take your call.",
           "weak": "By fall the role changed anyway, on nobody's terms. The plan was right; it just never met a calendar, and insight that misses its window reads later like hindsight."
         }
       }

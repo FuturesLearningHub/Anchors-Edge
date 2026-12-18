@@ -1,8 +1,8 @@
 {
  "slug": "apr-tuesday",
  "series": "Take-Off Tuesday",
- "month": "April 2027",
- "monthShort": "Apr",
+ "month": "June 2027",
+ "monthShort": "Jun",
  "monthIndex": 7,
  "theme": "Spot AI-Exposed Work",
  "goal": 3,
@@ -324,7 +324,7 @@
   "brandline": "Sort per task, test one call, keep the checking step."
  },
  "facilitator": {
-  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; no management experience assumed. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; April is the Spot AI-Exposed Work month.",
+  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; no management experience assumed. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; June is the Spot AI-Exposed Work month.",
   "pulse": "Seven days out, send the pulse: 'Did the test on your card run? What did it teach you about the call? Which task gets sorted next?' Count of completed tests is the Level 3 metric for the month.",
   "s1": {
    "title": "The decomposition",

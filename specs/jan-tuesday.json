@@ -1,8 +1,8 @@
 {
  "slug": "jan-tuesday",
  "series": "Take-Off Tuesday",
- "month": "January 2027",
- "monthShort": "Jan",
+ "month": "March 2027",
+ "monthShort": "Mar",
  "monthIndex": 4,
  "theme": "AI at Work: Start Where You Are",
  "goal": 3,
@@ -325,7 +325,7 @@
   "brandline": "Start where you are. Check before it ships."
  },
  "facilitator": {
-  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; many attendees will be opening an AI tool for the first time. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites and zero jargon; January opens the AI at Work theme with the new calendar year.",
+  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; many attendees will be opening an AI tool for the first time. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites and zero jargon; March opens the AI at Work theme.",
   "pulse": "Seven days out, send the pulse: 'Did you run the chore on your card? What did the check catch? What chore gets the next green light?' Count of completed first wins is the Level 3 metric for the month.",
   "s1": {
    "title": "Pick the chore",

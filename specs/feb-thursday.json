@@ -1,8 +1,8 @@
 {
  "slug": "feb-thursday",
  "series": "Thrive Thursday",
- "month": "February 2027",
- "monthShort": "Feb",
+ "month": "April 2027",
+ "monthShort": "Apr",
  "monthIndex": 5,
  "theme": "Retain, Grow, Move",
  "goal": 1,
@@ -323,7 +323,7 @@
   "brandline": "Say their name where it counts."
  },
  "facilitator": {
-  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; no management experience assumed. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; this session closes the February Retain, Grow, Move week.",
+  "audience": "All Vanderbilt staff in the Anchor's Edge weekly rhythm; no management experience assumed. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; this session closes the April Retain, Grow, Move week.",
   "pulse": "Seven days out, send the pulse: 'Did the advocacy move on your card happen? What did it cost, and what came back? Whose name do you say in rooms they are not in?' Count of completed advocacy moves is the Level 3 metric for the month.",
   "s1": {
    "title": "Advice versus advocacy",
@@ -395,7 +395,7 @@
    "coreNote": "Core: skip the breakout; ask for advocacy question answers in chat, roles only."
   },
   "capstoneSay": "Now make it real. One move: the showing, the ask, or the give. The role and the work, never a name. Build the card, pick the window, and copy it somewhere you will see it before Friday. Two quiet minutes, then we close.",
-  "closeSay": "That closes the Retain, Grow, Move week: Monday gave managers the bench, Tuesday pointed the Talent Marketplace and the Transfer Portal at your own next move, and today taught advocacy, which supports both. Make your move this week. If you want more on what keeps people, the LinkedIn Learning course Retaining Your Best Talent by Roberta Matuson, with its navigator-led stay-interview practice lab, runs all month. Next week Anchor's Edge rolls into March and Coaching as the Core Manager Behavior: a fresh Manager Monday, same rhythm, new theme.",
+  "closeSay": "That closes the Retain, Grow, Move week: Monday gave managers the bench, Tuesday pointed the Talent Marketplace and the Transfer Portal at your own next move, and today taught advocacy, which supports both. Make your move this week. If you want more on what keeps people, the LinkedIn Learning course Retaining Your Best Talent by Roberta Matuson, with its navigator-led stay-interview practice lab, runs all month. Next week Anchor's Edge rolls into May and Coaching as the Core Manager Behavior: a fresh Manager Monday, same rhythm, new theme.",
   "contingencies": [
    {
     "if": "Screen share or the site fails mid-session",

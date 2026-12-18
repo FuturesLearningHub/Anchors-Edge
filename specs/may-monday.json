@@ -1,8 +1,8 @@
 {
   "slug": "may-monday",
   "series": "Manager Monday",
-  "month": "May 2027",
-  "monthShort": "May",
+  "month": "July 2027",
+  "monthShort": "Jul",
   "monthIndex": 8,
   "theme": "Measured Leader Behavior",
   "goal": 2,
@@ -132,7 +132,7 @@
           }
         ],
         "heads": {
-          "strong": "A behavior the standard can find. Your team can name it, your calendar can prove it, and May can measure it.",
+          "strong": "A behavior the standard can find. Your team can name it, your calendar can prove it, and July can measure it.",
           "mid": "A real intention with weak visibility. The behavior may happen; the evidence of it is left to luck.",
           "weak": "A private resolution. By month end it reads exactly like doing nothing, because nothing about it can be seen."
         },
@@ -193,7 +193,7 @@
     ],
     "whens": [
       {"id": "week", "chip": "Starting this week", "out": "The behavior starts this week and is named to the team by Friday."},
-      {"id": "next11", "chip": "At my next 1:1", "out": "The behavior debuts at your next scheduled 1:1 and holds for the rest of May."},
+      {"id": "next11", "chip": "At my next 1:1", "out": "The behavior debuts at your next scheduled 1:1 and holds for the rest of July."},
       {"id": "month", "chip": "All month, on the calendar", "out": "The behavior runs the full month with a calendar footprint that can prove it happened."}
     ],
     "cardTitle": "My visible behavior card",
@@ -208,7 +208,7 @@
     "brandline": "Name it, schedule it, let the team see it."
   },
   "facilitator": {
-    "audience": "Vanderbilt people managers and team leads in the Anchor's Edge weekly rhythm. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; May is month eight, when the manager standard becomes visible, and measurable.",
+    "audience": "Vanderbilt people managers and team leads in the Anchor's Edge weekly rhythm. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; July is month eight, when the manager standard becomes visible, and measurable.",
     "pulse": "Seven days out, send the pulse: 'Is the behavior on your card named to your team and on the calendar? What did your evidence show that surprised you? What will you check next month?' Count of named, scheduled behaviors is the Level 3 metric for the month.",
     "s1": {
       "title": "What gets measured",

@@ -1,8 +1,8 @@
 {
  "slug": "dec-monday",
  "series": "Manager Monday",
- "month": "December 2026",
- "monthShort": "Dec",
+ "month": "February 2027",
+ "monthShort": "Feb",
  "monthIndex": 3,
  "theme": "The Vanderbilt Manager Standard",
  "goal": 2,
@@ -270,7 +270,7 @@
   "eyebrow": "Capstone · My standard behavior",
   "headline": "Pick one behavior and <em>schedule its first instance</em>.",
   "lead": "Pick the behavior your honest self-locate points to first. Roles only, never names; nothing you type is saved or sent.",
-  "whoLabel": "Which behavior gets your December, and what gap did you find?",
+  "whoLabel": "Which behavior gets your February, and what gap did you find?",
   "whoPlaceholder": "e.g. written feedback after milestones; none given since summer",
   "practiceLabel": "Which move do you make first?",
   "whoRow": "The behavior and the gap",
@@ -308,7 +308,7 @@
    {
     "id": "month",
     "chip": "By month end",
-    "out": "The move happens before December closes, scheduled today so it cannot slide."
+    "out": "The move happens before February closes, scheduled today so it cannot slide."
    }
   ],
   "cardTitle": "My standard behavior card",
@@ -323,7 +323,7 @@
   "brandline": "Schedule the behavior where your team can see it."
  },
  "facilitator": {
-  "audience": "Vanderbilt people managers and team leads in the Anchor's Edge weekly rhythm. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; December opens the Manager Effectiveness theme after November's Transfer Portal month, and this session introduces the standard itself.",
+  "audience": "Vanderbilt people managers and team leads in the Anchor's Edge weekly rhythm. Works for 6 to 40 on a call; breakouts run in pairs. No prerequisites; February opens the series and the Manager Effectiveness theme, and this session introduces the standard itself.",
   "pulse": "Seven days out, send the pulse: 'Which behavior did you pick? Has a colleague been able to witness it yet? What did the honest self-locate change?' Count of managers with one behavior visibly underway is the month's Level 3 signal.",
   "s1": {
    "title": "Behaviors, on the record",
@@ -388,7 +388,7 @@
      "Broad vows dissolve by Wednesday",
      "You can put one thing on a calendar"
     ],
-    "respond": "Exactly. The standard has many lines; your December needs one. A single visible behavior, repeated, moves your read on the whole list."
+    "respond": "Exactly. The standard has many lines; your February needs one. A single visible behavior, repeated, moves your read on the whole list."
    },
    "debrief": "Honest self-locates run on evidence: when a colleague last saw it. The output is one behavior with its first instance on the calendar.",
    "watchFor": "Managers who self-locate low on everything and spiral. Redirect to the one gap that matters most; the standard is a growth map and everyone starts somewhere on it.",

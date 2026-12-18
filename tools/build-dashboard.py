@@ -15,53 +15,53 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GOALS = {
     1: {"short": "Talent Marketplace & Transfer Portal",
         "desc": "Launch the Talent Marketplace and the Transfer Portal: helping leaders see talent needs, retain top talent, strengthen succession, and connecting employees to internal opportunities across the university.",
-        "months": "Feb"},
+        "months": "Apr"},
     2: {"short": "Manager Effectiveness at Scale",
         "desc": "Implement a Vanderbilt manager standard that measures demonstrated leader behavior.",
-        "months": "Dec · Mar · May"},
+        "months": "Feb · May · Jul"},
     3: {"short": "AI-Enabled Workforce Readiness",
         "desc": "Equip managers to identify AI-exposed work, critical skills, and emerging talent needs on their teams, and translate those insights into practical workforce actions.",
-        "months": "Jan · Apr · Jun"},
+        "months": "Mar · Jun · Aug"},
 }
 
 MONTHS = [
-    {"n": 3, "slug": "dec", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857233710", "date": "December 2026", "goal": 2,
+    {"n": 3, "slug": "dec", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857233710", "date": "February 2027", "goal": 2,
      "theme": "The Vanderbilt Manager Standard",
      "tagline": "Name the observable behaviors that define a Vanderbilt manager.",
      "nod": "Sustainable pace as a leader behavior.",
      "lil": "LinkedIn Learning: New Manager Foundations, Todd Dewett",
      "lab": "Manager Standard walk-through clinic (in person, navigator led)"},
-    {"n": 4, "slug": "jan", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300003109162241", "date": "January 2027", "goal": 3,
+    {"n": 4, "slug": "jan", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300003109162241", "date": "March 2027", "goal": 3,
      "theme": "AI at Work: Start Where You Are",
      "tagline": "Demystify AI and lead one safe first use case.",
      "nod": "Cognitive load: when to lean on AI, and when to rest.",
      "lil": "LinkedIn Learning: Generative AI for Business Leaders, Kian Katanforoosh",
      "lab": "First-AI-Win sandbox session (in person, navigator led)"},
-    {"n": 5, "slug": "feb", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002856953346", "date": "February 2027", "goal": 1,
+    {"n": 5, "slug": "feb", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002856953346", "date": "April 2027", "goal": 1,
      "theme": "Retain, Grow, Move",
      "tagline": "Succession and internal mobility, without the fear.",
      "nod": "Career wellness: growth as a wellbeing driver.",
      "lil": "LinkedIn Learning: Finding and Retaining High Potentials",
      "lab": "Stay-interview practice lab (in person, navigator led)"},
-    {"n": 6, "slug": "mar", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857610240", "date": "March 2027", "goal": 2,
+    {"n": 6, "slug": "mar", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857610240", "date": "May 2027", "goal": 2,
      "theme": "Coaching as the Core Manager Behavior",
      "tagline": "Coach the person, manage the task.",
      "nod": "Active listening lowers stress on both sides.",
      "lil": "LinkedIn Learning: Coaching Skills for Leaders and Managers, Sara Canaday",
      "lab": "GROW-model coaching practicum (in person, navigator led)"},
-    {"n": 7, "slug": "apr", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857350568", "date": "April 2027", "goal": 3,
+    {"n": 7, "slug": "apr", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857350568", "date": "June 2027", "goal": 3,
      "theme": "Spot AI-Exposed Work",
      "tagline": "See what's changing on your team before it changes you.",
      "nod": "Change fatigue: pacing team-level AI adoption.",
      "lil": "LinkedIn Learning: AI and the Future of Work: Workflows and Modern Tools for Tech Leaders",
      "lab": "Team AI-exposure mapping workshop (in person, navigator led)"},
-    {"n": 8, "slug": "may", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857240584", "date": "May 2027", "goal": 2,
+    {"n": 8, "slug": "may", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857240584", "date": "July 2027", "goal": 2,
      "theme": "Measured Leader Behavior",
      "tagline": "The standard becomes visible, and measurable.",
      "nod": "Receiving feedback without depleting yourself.",
      "lil": "LinkedIn Learning: Giving and Receiving Feedback, Gemma Leigh Roberts",
      "lab": "Feedback role-play and development-plan build (in person, navigator led)"},
-    {"n": 9, "slug": "jun", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857416915", "date": "June 2027", "goal": 3,
+    {"n": 9, "slug": "jun", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857416915", "date": "August 2027", "goal": 3,
      "theme": "From Insight to Action",
      "tagline": "Translate AI signals into reskill, redeploy, redesign, or hire.",
      "nod": "Closing the year: recovery before the next sprint.",
@@ -121,11 +121,10 @@ def session_row(m, day, label, aud):
 
 
 # Each month opens one month before it runs, so next month is always browsable.
-AVAIL = {1: "2026-01-01", 2: "2026-10-01", 3: "2026-11-01", 4: "2026-12-01",
-         5: "2027-01-01", 6: "2027-02-01", 7: "2027-03-01", 8: "2027-04-01",
-         9: "2027-05-01"}
-OPENS = {1: "", 2: "Oct 1", 3: "Nov 1", 4: "Dec 1",
-         5: "Jan 1", 6: "Feb 1", 7: "Mar 1", 8: "Apr 1", 9: "May 1"}
+AVAIL = {3: "2027-01-01", 4: "2027-02-01", 5: "2027-03-01", 6: "2027-04-01",
+         7: "2027-05-01", 8: "2027-06-01", 9: "2027-07-01"}
+OPENS = {3: "Jan 1", 4: "Feb 1", 5: "Mar 1", 6: "Apr 1",
+         7: "May 1", 8: "Jun 1", 9: "Jul 1"}
 
 
 def workshop_row(m):
