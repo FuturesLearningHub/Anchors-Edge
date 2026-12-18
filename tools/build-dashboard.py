@@ -181,18 +181,30 @@ JANUARY = {
 
 
 def event_row(e):
+    # Same three buttons as a course month. Sign up opens the Teams event;
+    # Launch and View recordings stay inactive until they have a link
+    # ("launch" / "recording" keys), like the course months' Sign up.
+    def btn(cls, label, url, missing):
+        if url:
+            return (f'<a class="{cls}" href="{html.escape(url)}" target="_blank" rel="noopener" '
+                    f'aria-label="{label} for {html.escape(e["title"])} (opens in a new tab)">{label}</a>')
+        return f'<a class="{cls}" href="#" data-signup title="{missing}">{label}</a>'
     return f'''
         <div class="session">
           <span class="session__day">{esc(e["series"])}<small>{esc(e["when"])}</small></span>
           <div class="session__body"><h4>{esc(e["title"])}</h4><p>{esc(e["desc"])}</p></div>
           <span class="session__cta">
-            <a class="btn btn--dark" href="{html.escape(e["url"])}" target="_blank" rel="noopener" aria-label="Register for {html.escape(e["title"])} (opens Microsoft Teams in a new tab)">Register</a>
+            {btn("btn btn--dark", "Launch", e.get("launch"), "Link coming soon")}
+            {btn("btn session__signup", "Sign up", e["url"], "")}
+            {btn("btn btn--ghost-dark", "View recordings", e.get("recording"), "Recording available after the session")}
           </span>
         </div>'''
 
 
 def january_card(j):
-    rows = "".join(event_row(e) for e in j["sessions"])
+    order = ["Manager Monday", "Take-Off Tuesday", "Wellness Wednesday", "Thrive Thursday"]
+    sessions = sorted(j["sessions"], key=lambda e: next(i for i, o in enumerate(order) if e["series"].startswith(o)))
+    rows = "".join(event_row(e) for e in sessions)
     return f'''
       <article class="month" data-goal="0" data-avail="2026-12-01" data-reveal id="jan2027">
         <div class="month__head">
