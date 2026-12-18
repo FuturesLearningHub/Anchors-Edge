@@ -21,22 +21,6 @@ SIGNUP = "[sign-up link]"   # replaced once the registration URL exists
 # The wellness thread for each month: the idea, why it belongs beside this
 # month's theme, and one thing a person can actually do the same day.
 WELLNESS = [
-    {"n": 1, "slug": "oct", "date": "October 2026", "theme": "See the Talent Around You",
-     "title": "Speaking up about what you are good at",
-     "points": [
-        "Talking about your own strengths at work is uncomfortable for most people, and staying quiet about them is a quiet cost: the work you would be best at goes to whoever mentioned it first.",
-        "Psychological safety is what makes that conversation possible. It is not comfort or agreement; it is the belief that naming a skill, a gap or a mistake will not be held against you.",
-        "You do not need a program for it. You need one honest sentence in one conversation this week.",
-     ],
-     "do": "Say one true sentence about your own work out loud this week: something you are good at, or something you want help with."},
-    {"n": 2, "slug": "nov", "date": "November 2026", "theme": "The Transfer Portal in Practice",
-     "title": "Belonging travels with you",
-     "points": [
-        "An internal move is exciting and unsettling at once. People leave a team where they knew everyone's shorthand and arrive somewhere they have to earn it again.",
-        "Belonging is rebuilt through small repeated contact, not a welcome lunch. Movers should expect a few awkward weeks and plan for them.",
-        "The people who stay behind feel it too. A teammate leaving well is not a rejection of the team, and saying so out loud helps.",
-     ],
-     "do": "If someone near you is moving, ask what they want to keep from this team. If someone new arrived, invite them to one thing this week."},
     {"n": 3, "slug": "dec", "date": "December 2026", "theme": "The Vanderbilt Manager Standard",
      "title": "Pace is a leadership behavior",
      "points": [

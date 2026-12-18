@@ -22,8 +22,6 @@ dash = import_module("build-dashboard".replace("-", "_")) if False else None
 
 # month data mirrors the dashboard (kept small here to stay standalone)
 MONTHS = [
-    {"n": 1, "slug": "oct", "date": "October 2026", "goal": 1, "theme": "See the Talent Around You"},
-    {"n": 2, "slug": "nov", "date": "November 2026", "goal": 1, "theme": "The Transfer Portal in Practice"},
     {"n": 3, "slug": "dec", "date": "December 2026", "goal": 2, "theme": "The Vanderbilt Manager Standard"},
     {"n": 4, "slug": "jan", "date": "January 2027", "goal": 3, "theme": "AI at Work: Start Where You Are"},
     {"n": 5, "slug": "feb", "date": "February 2027", "goal": 1, "theme": "Retain, Grow, Move"},
@@ -178,7 +176,7 @@ def build():
     os.makedirs(os.path.join(ROOT, "comms"), exist_ok=True)
     out = os.path.join(ROOT, "comms", "index.html")
     open(out, "w").write(page)
-    print("wrote comms/index.html (27 sessions)")
+    print("wrote comms/index.html (%d sessions)" % (3 * len(MONTHS)))
     return out
 
 

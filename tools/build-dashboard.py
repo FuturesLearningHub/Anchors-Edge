@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GOALS = {
     1: {"short": "Talent Marketplace & Transfer Portal",
         "desc": "Launch the Talent Marketplace and the Transfer Portal: helping leaders see talent needs, retain top talent, strengthen succession, and connecting employees to internal opportunities across the university.",
-        "months": "Oct · Nov · Feb"},
+        "months": "Feb"},
     2: {"short": "Manager Effectiveness at Scale",
         "desc": "Implement a Vanderbilt manager standard that measures demonstrated leader behavior.",
         "months": "Dec · Mar · May"},
@@ -25,18 +25,6 @@ GOALS = {
 }
 
 MONTHS = [
-    {"n": 1, "slug": "oct", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857465640", "date": "October 2026", "goal": 1,
-     "theme": "See the Talent Around You",
-     "tagline": "Make talent, skill, and opportunity visible across the team.",
-     "nod": "Psychological safety enables talent honesty.",
-     "lil": "LinkedIn Learning: Talent Management, Don Phin",
-     "lab": "Know-Your-Team talent-mapping lab (in person, navigator led)"},
-    {"n": 2, "slug": "nov", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857214466", "date": "November 2026", "goal": 1,
-     "theme": "The Transfer Portal in Practice",
-     "tagline": "Move people to opportunity without moving them out.",
-     "nod": "Belonging travels: supporting movers and stayers.",
-     "lil": "LinkedIn Learning: Building Your Team, Chris Croft",
-     "lab": "Portal walkthrough and skill-profile clinic (in person, navigator led)"},
     {"n": 3, "slug": "dec", "lil_url": "https://ecsr.fa.us2.oraclecloud.com/fscmUI/redwood/learner/learn/redirect?learningItemType=ORA_COURSE&learningItemId=300002857233710", "date": "December 2026", "goal": 2,
      "theme": "The Vanderbilt Manager Standard",
      "tagline": "Name the observable behaviors that define a Vanderbilt manager.",
@@ -485,4 +473,4 @@ for ch, name in (("—", "em dash"), ("–", "en dash")):
     assert ch not in page, "dashboard contains an " + name
 
 open(os.path.join(ROOT, "index.html"), "w").write(page)
-print("wrote index.html (%d of 27 course sessions linked)" % built)
+print("wrote index.html (%d of %d course sessions linked)" % (built, 3 * len(MONTHS)))
